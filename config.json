@@ -1,21 +1,42 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
+    "name": "삼보공인중개사사무소",
+    "ceo": "이금숙",
     "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
-    "bizNo": "",
-    "address": "",
-    "kakao": "",
+    "phone": "031-455-7775",
+    "mobile": "010-7403-0642",
+    "regNo": "41410-2025-00012",
+    "bizNo": "885-28-01796",
+    "address": "경기도 군포시 번영로 586, 1층",
+    "kakao": "https://open.kakao.com/o/g1lt8aTi",
     "slogan": "",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "삼보부동산_로고_가로형_네이비.png",
+    "photo": "프로필_온화한미소_보정_1024.png"
   },
-  "area": "",
+  "area": "산본·금정",
   "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "regions": [
+    {
+      "code": "41410",
+      "name": "경기 군포시"
+    }
+  ],
+  "groups": [
+    {
+      "name": "산본·금정",
+      "code": "41410",
+      "dongs": [
+        "산본동",
+        "금정동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "군포시",
+      "금정역",
+      "산본역"
+    ]
+  }
 }
